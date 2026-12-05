@@ -23,7 +23,7 @@ export default function TrainersPage() {
   return (
     <PageTransition>
       {/* Header */}
-      <section className="pt-32 pb-14 bg-[#0A0B0D] bg-arch-grid border-b border-white/10">
+      <section className="pt-32 pb-14 bg-[#0A0B0D]/45 backdrop-blur-[2px] bg-arch-grid border-b border-white/15">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.22em] text-[#E5FF3B]">
             <span className="w-6 h-px bg-[#E5FF3B]" />
@@ -57,7 +57,7 @@ export default function TrainersPage() {
       </section>
 
       {/* Trainers Grid */}
-      <section className="py-16 sm:py-20 bg-[#0A0B0D]">
+      <section className="py-16 sm:py-20 bg-[#0A0B0D]/55 backdrop-blur-[2px]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {filteredTrainers.map((trainer, idx) => (

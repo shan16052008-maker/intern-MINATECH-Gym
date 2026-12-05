@@ -9,7 +9,7 @@ export default function TrainerCard({ trainer, index = 0 }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.15 }}
       transition={{ duration: 0.45, delay: Math.min(index * 0.08, 0.3) }}
-      className="group flex flex-col rounded-3xl bg-[#13161B] border border-white/10 overflow-hidden hover:border-[#E5FF3B]/45 transition-all duration-300"
+      className="group flex flex-col rounded-3xl bg-[#13161B]/82 backdrop-blur-md border border-white/15 overflow-hidden hover:border-[#E5FF3B]/45 transition-all duration-300"
     >
       {/* Portrait Container */}
       <div className="relative aspect-[3/4] overflow-hidden bg-[#0A0B0D]">

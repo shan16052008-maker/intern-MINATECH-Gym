@@ -26,12 +26,12 @@ export default function PlanCard({
         }
       }}
       aria-pressed={isSelected}
-      className={`relative flex flex-col justify-between rounded-3xl p-6 sm:p-7 transition-all duration-300 cursor-pointer text-left ${
+      className={`relative flex flex-col justify-between rounded-3xl p-6 sm:p-7 backdrop-blur-md transition-all duration-300 cursor-pointer text-left ${
         isSelected
-          ? 'bg-gradient-to-b from-[#1A2014] to-[#13161B] border-2 border-[#E5FF3B] shadow-[0_0_40px_rgba(229,255,59,0.18)] -translate-y-1'
+          ? 'bg-gradient-to-b from-[#1A2014]/92 to-[#13161B]/88 border-2 border-[#E5FF3B] shadow-[0_0_40px_rgba(229,255,59,0.18)] -translate-y-1'
           : plan.recommended
-            ? 'bg-gradient-to-b from-[#1B1F27] to-[#13161B] border border-[#E5FF3B]/50 hover:border-[#E5FF3B]'
-            : 'bg-[#13161B] border border-white/10 hover:border-white/25'
+            ? 'bg-gradient-to-b from-[#1B1F27]/88 to-[#13161B]/84 border border-[#E5FF3B]/50 hover:border-[#E5FF3B]'
+            : 'bg-[#13161B]/82 border border-white/15 hover:border-white/30'
       }`}
     >
       {/* Top Badge Row */}

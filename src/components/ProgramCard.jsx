@@ -8,7 +8,7 @@ export default function ProgramCard({ program, onSelect, index = 0 }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.15 }}
       transition={{ duration: 0.45, delay: Math.min(index * 0.06, 0.3) }}
-      className="group relative flex flex-col rounded-2xl bg-[#13161B] border border-white/10 overflow-hidden hover:border-[#E5FF3B]/45 transition-all duration-300 shadow-[0_12px_36px_rgba(0,0,0,0.35)]"
+      className="group relative flex flex-col rounded-2xl bg-[#13161B]/82 backdrop-blur-md border border-white/15 overflow-hidden hover:border-[#E5FF3B]/45 transition-all duration-300 shadow-[0_12px_36px_rgba(0,0,0,0.35)]"
     >
       {/* Image Header */}
       <div className="relative aspect-[16/10] overflow-hidden bg-[#0A0B0D]">

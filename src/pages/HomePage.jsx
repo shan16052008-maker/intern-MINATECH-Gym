@@ -37,6 +37,7 @@ export default function HomePage() {
     phone: '',
     email: '',
     goal: 'Strength & Muscle Building',
+    plan: 'Half-Yearly Pro',
   });
   const [errors, setErrors] = useState({});
   const [submitted, setSubmitted] = useState(false);
@@ -73,15 +74,15 @@ export default function HomePage() {
   return (
     <PageTransition>
       {/* 1. HERO SECTION */}
-      <section className="relative min-h-[92vh] flex items-end pt-28 pb-14 sm:pb-20 overflow-hidden bg-[#0A0B0D]">
+      <section className="relative min-h-[92vh] flex items-end pt-28 pb-14 sm:pb-20 overflow-hidden bg-transparent">
         <div className="absolute inset-0">
           <img
             src="/images/hero-gym.jpg"
             alt="ForgeHouse Athletic Club main training floor"
-            className="w-full h-full object-cover object-center scale-[1.02]"
+            className="w-full h-full object-cover object-center scale-[1.02] opacity-75"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0A0B0D] via-[#0A0B0D]/75 to-[#0A0B0D]/45" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0A0B0D] via-[#0A0B0D]/70 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0A0B0D]/80 via-[#0A0B0D]/45 to-[#0A0B0D]/30" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0A0B0D]/80 via-[#0A0B0D]/45 to-transparent" />
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full space-y-12">
@@ -166,7 +167,7 @@ export default function HomePage() {
       </section>
 
       {/* 2. BRIEF GYM INTRODUCTION */}
-      <section className="py-20 sm:py-28 bg-[#0A0B0D] bg-arch-grid">
+      <section className="py-20 sm:py-28 bg-[#0A0B0D]/45 backdrop-blur-[2px] bg-arch-grid">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             <motion.div
@@ -265,7 +266,7 @@ export default function HomePage() {
       </section>
 
       {/* 3. FACILITY HIGHLIGHTS */}
-      <section className="py-20 sm:py-24 bg-[#0D0F13] border-y border-white/10">
+      <section className="py-20 sm:py-24 bg-[#0D0F13]/65 backdrop-blur-[2px] border-y border-white/15">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <SectionHeader
             eyebrow="Facility Highlights"
@@ -327,7 +328,7 @@ export default function HomePage() {
       </section>
 
       {/* 4. POPULAR FITNESS PROGRAMS */}
-      <section className="py-20 sm:py-24 bg-[#0A0B0D]">
+      <section className="py-20 sm:py-24 bg-[#0A0B0D]/45 backdrop-blur-[2px]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <SectionHeader
             eyebrow="Training Tracks"
@@ -358,7 +359,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. MEMBERSHIP PLAN HIGHLIGHTS */}
-      <section className="py-20 sm:py-24 bg-[#0D0F13] border-y border-white/10">
+      <section className="py-20 sm:py-24 bg-[#0D0F13]/65 backdrop-blur-[2px] border-y border-white/15">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <SectionHeader
             eyebrow="Memberships"
@@ -409,7 +410,7 @@ export default function HomePage() {
       </section>
 
       {/* 6. CUSTOMER TESTIMONIALS */}
-      <section className="py-20 sm:py-24 bg-[#0A0B0D]">
+      <section className="py-20 sm:py-24 bg-[#0A0B0D]/45 backdrop-blur-[2px]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <SectionHeader
             eyebrow="Member Proof"
@@ -452,7 +453,7 @@ export default function HomePage() {
       </section>
 
       {/* 7. CONTACT / MEMBERSHIP ENQUIRY SECTION */}
-      <section className="py-20 sm:py-24 bg-[#0D0F13] border-t border-white/10">
+      <section className="py-20 sm:py-24 bg-[#0D0F13]/65 backdrop-blur-[2px] border-t border-white/15">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="rounded-3xl bg-gradient-to-br from-[#161A22] via-[#13161B] to-[#0E1014] border border-white/15 p-6 sm:p-10 lg:p-12 grid lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6 space-y-5">
@@ -515,6 +516,7 @@ export default function HomePage() {
                         phone: '',
                         email: '',
                         goal: 'Strength & Muscle Building',
+                        plan: 'Half-Yearly Pro',
                       });
                     }}
                     className="px-5 py-2.5 rounded-full bg-white/10 text-xs font-semibold text-white hover:bg-white/15 cursor-pointer"
@@ -598,6 +600,25 @@ export default function HomePage() {
                         <option>Yoga & Mobility</option>
                       </select>
                     </div>
+                  </div>
+
+                  <div>
+                    <label htmlFor="home-plan" className="block text-xs font-mono text-[#9CA3AF] mb-1.5">
+                      Membership Interest
+                    </label>
+                    <select
+                      id="home-plan"
+                      value={enquiry.plan}
+                      onChange={(e) => setEnquiry({ ...enquiry, plan: e.target.value })}
+                      className="w-full px-4 py-3 rounded-xl bg-[#13161B] border border-white/15 text-sm text-white focus:outline-none focus:border-[#E5FF3B]"
+                    >
+                      <option>Free Trial Session First</option>
+                      {MEMBERSHIP_PLANS.map((plan) => (
+                        <option key={plan.id} value={plan.name}>
+                          {plan.name} ({plan.price} / {plan.duration})
+                        </option>
+                      ))}
+                    </select>
                   </div>
 
                   <button

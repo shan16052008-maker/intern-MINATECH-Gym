@@ -41,7 +41,7 @@ export default function PlansPage() {
   return (
     <PageTransition>
       {/* Header */}
-      <section className="pt-32 pb-14 bg-[#0A0B0D] bg-arch-grid border-b border-white/10">
+      <section className="pt-32 pb-14 bg-[#0A0B0D]/45 backdrop-blur-[2px] bg-arch-grid border-b border-white/15">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
           <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.22em] text-[#E5FF3B]">
             <span className="w-6 h-px bg-[#E5FF3B]" />
@@ -58,7 +58,7 @@ export default function PlansPage() {
       </section>
 
       {/* Plans Grid + Visual Feedback Banner */}
-      <section className="py-16 sm:py-20 bg-[#0A0B0D]">
+      <section className="py-16 sm:py-20 bg-[#0A0B0D]/50 backdrop-blur-[2px]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           {/* Interactive Selection Banner */}
           <motion.div
@@ -107,7 +107,7 @@ export default function PlansPage() {
       </section>
 
       {/* Tier Comparison Matrix */}
-      <section className="py-16 sm:py-20 bg-[#0D0F13] border-y border-white/10">
+      <section className="py-16 sm:py-20 bg-[#0D0F13]/65 backdrop-blur-[2px] border-y border-white/15">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <SectionHeader
             eyebrow="Side-By-Side"
@@ -155,7 +155,7 @@ export default function PlansPage() {
       </section>
 
       {/* FAQ Accordion */}
-      <section className="py-16 sm:py-20 bg-[#0A0B0D]">
+      <section className="py-16 sm:py-20 bg-[#0A0B0D]/50 backdrop-blur-[2px]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <SectionHeader
             eyebrow="Questions"

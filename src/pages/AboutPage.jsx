@@ -22,7 +22,7 @@ export default function AboutPage() {
   return (
     <PageTransition>
       {/* Page Header */}
-      <section className="pt-32 pb-16 bg-[#0A0B0D] bg-arch-grid border-b border-white/10">
+      <section className="pt-32 pb-16 bg-[#0A0B0D]/45 backdrop-blur-[2px] bg-arch-grid border-b border-white/15">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.22em] text-[#E5FF3B]">
             <span className="w-6 h-px bg-[#E5FF3B]" />
@@ -40,7 +40,7 @@ export default function AboutPage() {
       </section>
 
       {/* Achievements Strip */}
-      <section className="py-12 bg-[#13161B] border-b border-white/10">
+      <section className="py-12 bg-[#13161B]/75 backdrop-blur-md border-b border-white/15">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
             {[
@@ -61,7 +61,7 @@ export default function AboutPage() {
       </section>
 
       {/* Mission & Vision */}
-      <section className="py-20 bg-[#0A0B0D]">
+      <section className="py-20 bg-[#0A0B0D]/45 backdrop-blur-[2px]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <SectionHeader
             eyebrow="Purpose & Direction"
@@ -113,7 +113,7 @@ export default function AboutPage() {
       </section>
 
       {/* History & Milestones */}
-      <section className="py-20 bg-[#0D0F13] border-y border-white/10">
+      <section className="py-20 bg-[#0D0F13]/65 backdrop-blur-[2px] border-y border-white/15">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <SectionHeader
             eyebrow="Our Evolution"
@@ -148,7 +148,7 @@ export default function AboutPage() {
       </section>
 
       {/* Reasons to Choose */}
-      <section className="py-20 bg-[#0A0B0D]">
+      <section className="py-20 bg-[#0A0B0D]/45 backdrop-blur-[2px]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <SectionHeader
             eyebrow="The Difference"
@@ -183,7 +183,7 @@ export default function AboutPage() {
       </section>
 
       {/* Interactive Facilities & Equipment Overview */}
-      <section className="py-20 bg-[#0D0F13] border-t border-white/10">
+      <section className="py-20 bg-[#0D0F13]/65 backdrop-blur-[2px] border-t border-white/15">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <SectionHeader
             eyebrow="Equipment Inventory"
